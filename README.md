@@ -33,6 +33,62 @@ The project was carried out as a multi-tool data analytics project using:
 - **Microsoft Excel** — initial data inspection and cleaning, Duplicate Checks, Sheet organization, and pivot charts
 - **SQL Server Management Studio (SSMS) & SQLite** — structured queries, and default-rate breakdowns
 - **Power BI** — interactive dashboarding, Visual KPI tracking, Slicers
+
+
+
+
+
+## Dataset Overview
+
+The dataset (`healthcare_dataset.csv`) contains **55,500 rows** and **15 columns** (expanded to **54,860 validated rows** and **17 columns** after cleaning representing patient demographics, clinical diagnoses, hospital stay, and insurer billing records.
+
+| Column | Data Type | Description |
+| :--- | :--- | :--- |
+| `Name` | String | Full name of the admitted patient (standardized to proper title case) |
+| `Age` | Integer | Age of the patient at admission (`13`–`89` years) |
+| `Gender` | String | Patient gender category (`Male`, `Female`) |
+| `Blood Type` | String | Patient blood group (`A+`, `A-`, `B+`, `B-`, `AB+`, `AB-`, `O+`, `O-`) |
+| `Medical Condition` | String | Primary clinical diagnosis (`Arthritis`, `Asthma`, `Cancer`, `Diabetes`, `Hypertension`, `Obesity`) |
+| `Date of Admission` | Date (`YYYY-MM-DD`) | Date the patient was admitted to the hospital (`2019-05-08` to `2024-05-07`) |
+| `Doctor` | String | Attending physician assigned to the patient's admission |
+| `Hospital` | String | Name of the healthcare facility where care was provided |
+| `Insurance Provider` | String | Payer covering the admission (`Aetna`, `Blue Cross`, `Cigna`, `Medicare`, `UnitedHealthcare`) |
+| `Billing Amount` | Decimal | Total billed charge for the hospital stay  (rounded to 2 decimal places) |
+| `Room Number` | Integer | Hospital room number assigned during the inpatient stay |
+| `Admission Type` | String | Urgency classification of the visit (`Elective`, `Emergency`, `Urgent`) |
+| `Discharge Date` | Date (`YYYY-MM-DD`) | Date the patient was discharged (`2019-05-09` to `2024-06-06`) |
+| `Medication` | String | Prescribed medication administered during care (`Aspirin`, `Ibuprofen`, `Lipitor`, `Paracetamol`, `Penicillin`) |
+| `Test Results` | String | Diagnostic laboratory/clinical test outcome (`Normal`, `Abnormal`, `Inconclusive`) |
+| `Length_of_Stay` *(Derived)* | Integer | Total inpatient duration in days (`Discharge Date - Date of Admission`, ranging from `1` to `30` days) |
+| `Age_Group` *(Derived)* | String | Standardized demographic age bracket (`0-17`, `18-35`, `36-50`, `51-65`, `65+`) |
+
+## Data Cleaning
+
+To ensure analytical reproducibility, the raw dataset underwent a multi-step transformation across structured Excel worksheets (`Raw_Data`, `Clean_Data`, and `Final_Data`):
+
+### 1. Worksheet Architecture & Row Retention
+* **Imported `healthcare_dataset.csv` (`A1:O55501`, `55,500` rows × `15` columns)** into `Raw_Data` as an unaltered baseline. Created `Clean_Data` (`A1:Q55501`) to execute text standardization
+* **Analysis-Ready Dataset (`Final_Data`):** Extracted **`54,860` validated records** (`A1:Q54861`) into `Final_Data` after removing **`534` exact duplicate rows** and **`106` negative billing records** (`Billing Amount <= $0`).
+
+### 2. Baseline Rule Checks & Text Standardization
+* **Completeness & Uniqueness:** Audited columns `A:O` for missing/blank cells (`0` found) and exact duplicate rows (`534` found and removed, leaving `54,966` unique records).
+* **Text & Facility Standardization:**
+  * Standardized mixed-case patient names in `Name` using `TRIM(PROPER())` across all `55,500` records (e.g., `Bobby JacksOn` $\rightarrow$ `Bobby Jackson`).
+  * Cleaned `4,776+` inconsistent `Hospital` entries by stripping extra whitespace, trailing punctuation (`,`, `.`, `-`), and stray leading or trailing `"and"` connectors.
+* **Financial & Date Consistency:**
+  * Flagged and excluded **`106` records** with negative `Billing Amount` values (`< $0`, down to `-$2,008.49`; `0` zero  records existed) so invalid entries would not distort `SUM` or `AVG` revenue calculations, then rounded valid amounts to `2` decimal places.
+  * Validated `Date of Admission` and `Discharge Date` formatting (`YYYY-MM-DD`) and confirmed `Discharge Date > Date of Admission` across all `54,860` records (`0` date anomalies).
+
+### 3. Derived Clinical & Demographic Bands
+Standardized continuous patient attributes to support Excel Pivot Table grouping, SQL aggregation, and Power BI slicing:
+
+| Derived Feature | Grouping Logic & Thresholds |
+| :--- | :--- |
+| `Length_of_Stay` | Computed as `Discharge Date - Date of Admission` (`1` to `30` days; cohort mean = `15.50` days) to measure true inpatient bed-day alongside raw admission counts. |
+| `Age_Group` | Pediatric (`0–17`), Young Adult (`18–35`), Middle Adult (`36–50`), Older Adult (`51–65`), Senior (`65+`) |
+
+
+
   
 
 
