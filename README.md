@@ -376,5 +376,70 @@ Across all 10 hospitals (**155** total admissions), total billing amount is **`4
 * **Highest & Lowest Average Billing Amount:** **LLC Johnson** has the highest average billing amount at **`35,287.57`** (`388,163.28` across `11` admissions), which is **`7,856.14`** above the grand total average (`27,431.43`), followed by **Johnson PLC** at **`31,218.29`**. **Smith Ltd** has the lowest average billing amount at **`23,170.26`** (`370,724.14` across `16` admissions), which is **`12,117.31`** lower than **LLC Johnson** and **`4,261.17`** below the grand total average (`27,431.43`).
 
 
+
+
+
+#### Key Insights 
+
+### 1. Physician Billing & Length of Stay
+* **Longer Hospital Stays Do Not Automatically Generate Higher Billing: ** William Johnson (**152** total days; **21.71** average day stay) and Melissa Smith (**139** total days; **19.86** average day stay) 
+
+Yet John Smith generates the highest total billing (**313,339.36**) with a much shorter average stay, proving that total revenue is driven by **patient admission volume)** rather than prolonged inpatient stays.
+* **High-Volume Doctors Anchor Top Revenue:** John Smith (**313,339.36**) and Michael Smith (**309,027.08**) lead all physicians in total billing because they account for the highest admission volume (**11** each), followed by Robert Smith (**273,241.71** across **9** admissions). Together, the top two admission leaders generate **622,366.44** in total billing.
+
+---
+
+### 2. Hospital & Facility Revenue Dynamics
+* **High Patient Volume Drives Top Total Revenue Even When Per-Admission Billing Is Low:** Johnson PLC leads both admissions (**21**) and total billing Amount (**655,584.18**), combining peak volume with an above-average bill per admission (**31,218.29** vs. the **27,431.43** overall average). Meanwhile, Ltd Smith ranks second in total billing (**465,114.51**) strictly due to high admission volume (**20** admissions), even though its average billing Amount is low.
+  
+
+
+---
+
+### 3. Chronic Conditions & Bed Occupancy
+* **Admission Counts, Not Stay Duration Drive Condition Occupancy:** Average length of stay is virtually identical across all six chronic conditions. Because stay durations are almost identical, differences in total bed occupancy (**62,219** to **65,271** bed-days) are driven by patient admission counts rather than individual patients staying longer for a specific diagnosis.
+* **Two Chronic Conditions Account for majority of Total Bed Capacity:** Arthritis (**65,271** bed-days; **15.53**-day average) and Hypertension (**64,385** bed-days; **15.54**-day average) together have **129,656** bed-days. roughly **34%** of the entire **380,860** bed-day capacity making them the primary drivers of ongoing inpatient bed demand.
+
+---
+
+### 4. Patient Age Demographics 
+* **Two Age Groups Drive Over Half of All Inpatient Capacity:** Together, Seniors (65+) (**7,279** admissions; **113,162** bed-days) and Young Adults (18–35) (**6,371** admissions; **98,184** bed-days) account for **13,650** admissions (**55.54%**) and **211,346** bed-days (**55.49%** of total inpatient occupancy), meaning ward capacity planning is dependent on these two age groups.
+* ** Seniors (65+) create  pressure through both high admission volume (**7,279**) and the longest average stay (**15.55** days), resulting in the highest cumulative bed occupancy (**113,162** bed-days). Also Young Adults (18–35) rank second in total bed-days (**98,184**) through high admission frequency (**6,371** visits) while maintaining the fastest bed turnover (**15.41**-day average stay), as they have rapid admission rate and-discharge.
+  
+
+
+---
+
+### 5. Admission Types & Unscheduled Bed Demand
+* ** Exactly **65.91%** (**16,200** admissions) occur without prior scheduling, leaving the hospital with limited control over when most of its beds are filled.
+* **Urgent Cases Outnumber True Emergencies:** Urgent admissions (**33.49%**; **8,232** cases) slightly exceed Emergency admissions (**32.42%**; **7,968** cases), demonstrating that life-threatening emergencies don't drive the bulk of unplanned bed demand.
+* ** Because unscheduled patients take priority, elective admissions (the remaining **34.09%**) face constant risk of delays, cancellations, and overcrowding whenever unscheduled arrivals spike.
+
+---
+
+### 6. Monthly & Seasonal Admission Trends
+
+* **Admission Volume jumps directly from its lowest point in **February (1,898)** to its second-highest peak in **March (2,138)**—an immediate **+12.6%** surge (**+240** admissions) in 30 days before dropping back down in **April (1,942)**.
+* **Optimal Windows for Maintenance and Staff Leave:** **February (1,898)** and **April (1,942)** offer the clearest low-volume windows for scheduling equipment maintenance, ward renovations, and staff leave, whereas **August**, **March**, and **January** require full staffing.
+
+---
+
+### 7. Medication Billing Performance
+* **Revenue Is Evenly Balanced Across All Medications:** The gap between the highest-grossing medication (**Penicillin: 127.80M**) and the lowest (**Lipitor: 125.10M**) is only **~2.70M** (roughly **2.1%** difference), confirming that revenue is well-diversified rather than dependent on a single high-earning drug.
+* **High Prescription Volume Puts Penicillin at #1:** **Paracetamol** generates the highest average revenue per patient (**25,948.62**), yet **Penicillin** leads in total revenue (**127.80M** vs. **126.68M**), proving that Penicillin is prescribed to more patients and relies on volume as its primary revenue driver.
+* **Patient Bills Stay Consistent Regardless of Medication:** Average billing per admission varies by less than **804** across all five medications from **25,948.62** (Paracetamol) down to **25,145.33** (Lipitor), a spread of only **3.1%**. Baseline hospital stay and care costs drive patient bills far more than drug selection.
+
+---
+
+### 8. Insurance Provider (Payer) Performance
+* **Volume Drives Top-Line insurance payer Revenue:** **Aetna** records the highest average bill per patient (**25,737.00**) yet ranks lowest in admission volume (**4,859**). Meanwhile, **Cigna** leads total revenue (**127.40M**) simply by bringing in the most patients (**4,963**), showing that patient volume outweighs minor differences in per-case billing.
+* **Standardized Billing Across All Payers:** Average billing per admission varies by only **168.53** from highest (**Aetna: 25,737.00**) to lowest (**Blue Cross: 25,568.47**)—less than **0.7%** variance around the **25,655.49** grand average. Even **Medicare (25,617.71)** bills nearly identically to commercial insurers, confirming that charges are standardized by clinical care rather than inflated or discounted by insurance type.
+
+
+
+
+
+
+
   
 
