@@ -76,7 +76,7 @@ To ensure analytical reproducibility, the raw dataset underwent a multi-step tra
   * Standardized mixed-case patient names in `Name` using `TRIM(PROPER())` across all `55,500` records (e.g., `Bobby JacksOn` $\rightarrow$ `Bobby Jackson`).
   * Cleaned `4,776+` inconsistent `Hospital` entries by stripping extra whitespace, trailing punctuation (`,`, `.`, `-`), and stray leading or trailing `"and"` connectors.
 * **Financial & Date Consistency:**
-  * Flagged and excluded **`106` records** with negative `Billing Amount` values (`< $0`, down to `-$2,008.49`; `0` zero  records existed) so invalid entries would not distort `SUM` or `AVG` revenue calculations, then rounded valid amounts to `2` decimal places.
+  * Flagged and excluded **`106` records** with negative `Billing Amount` values (`< 0`, down to `-2,008.49`; `0` zero  records existed) so invalid entries would not distort `SUM` or `AVG` revenue calculations, then rounded valid amounts to `2` decimal places.
   * Validated `Date of Admission` and `Discharge Date` formatting (`YYYY-MM-DD`) and confirmed `Discharge Date > Date of Admission` across all `54,860` records (`0` date anomalies).
 
 ### 3. Derived Clinical & Demographic Bands
