@@ -148,6 +148,31 @@ Across the analyzed patient records (**380,860** total bed-days and an overall a
 * **Total Bed Demand Is Led by Arthritis and Hypertension:** **Arthritis** consumes the largest share of inpatient capacity at **`65,271` bed-days** (`15.53` days average), followed closely by **Hypertension** at **`64,385` bed-days** (`15.54` days average). Together, these two conditions account for **`129,656` bed-days**, underscoring the need for strong baseline ward and rehabilitation capacity for musculoskeletal and cardiovascular care.
 * **Longest Average Stays Occur in Asthma and Cancer:** **Asthma** records the longest average stay at **`15.58` days** (`63,297` total bed-days), closely followed by **Cancer** at **`15.56` days** (`63,184` total bed-days). Longer per-patient stays tie up beds increasing ward congestion risk when admissions surge.
 * **Diabetes** has the shortest average stay at **`15.35` days** (`62,504` total bed-days), while **Obesity** records the lowest cumulative bed-days at **`62,219`** (`15.41` days average).
-* **Balanced Multi-Condition Demand Requires Flexible Resource Allocation:** With only **`3,052` bed-days** separating the highest condition (**Arthritis**, `65,271`) from the lowest (**Obesity**, `62,219`)—and all average stays falling within a narrow **`0.23`-day** band (`15.35` to `15.58` days)—the hospital faces consistent demand across all six conditions. 
+* **Balanced Multi-Condition Demand Requires Flexible Resource Allocation:** With only **`3,052` bed-days** separating the highest condition (**Arthritis**, `65,271`) from the lowest (**Obesity**, `62,219`)—and all average stays falling within a narrow **`0.23`-day** band (`15.35` to `15.58` days)—the hospital faces consistent demand across all six conditions.
+
+
+
+### 2. Bed Capacity & Length of Stay by Age Group
+
+Across the **24,579** analyzed adult admissions (**380,860** total bed-days and an overall average stay of **15.50 days**), inpatient bed demand is heavily concentrated in the **`65+`** senior cohort, followed by the **`18–35`** young adult cohort.
+
+| Age Group | Number of Admissions | Total Bed Stay (Bed-Days) | Average Bed Stay (Days) |
+| :--- | :---: | :---: | :---: |
+| **65+** | `7,279` | `113,162` | `15.55` |
+| **18–35** | `6,371` | `98,184` | `15.41` |
+| **36–50** | `5,456` | `84,816` | `15.55` |
+| **51–65** | `5,473` | `84,698` | `15.48` |
+| **Grand Total** | **`24,579`** | **`380,860`** | **`15.50`** |
+
+#### Key Hospital Insights
+* **Seniors (`65+`) Drive the Heaviest Overall Bed Demand:** The **`65+`** group has the highest admission count (**`7,279`**), the largest  bed occupancy (**`113,162` bed-days**), and the longest average stay (**`15.55` days**). Because seniors generate both high arrival volume and longer stays, geriatric ward capacity and post-acute discharge coordination are critical priorities.
+* **Young Adults (`18–35`) Rank Second Through High Admission Volume:** The **`18–35`** cohort accounts for the second-highest admissions (**`6,371`**) and total bed stay (**`98,184` bed-days**), despite having the fastest bed turnover (**`15.41` days** average stay). Together, **`65+`** and **`18–35`** account for **`211,346` bed-days**—more than half of all inpatient bed occupancy.
+* **Middle-Aged (`36–50`) and Older Adults (`51–65`) :** Both show nearly identical admission counts (**`5,456`** vs. **`5,473`**) and cumulative bed-days (**`84,816`** vs. **`84,698`**). Notably, **`36–50`** patients match seniors in average stay length (**`15.55` days**), indicating that while they are admitted less frequently, their inpatient episodes require comparable recovery durations.
+  
+
+
+
+
+
 
 
