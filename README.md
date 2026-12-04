@@ -145,16 +145,18 @@ Across the analyzed patient records (**380,860** total bed-days and an overall a
 | **Grand Total** | **`380,860`** | **`15.50`** |
 
 #### Key Hospital Findings 
-* **Total Bed Demand Is Led by Arthritis and Hypertension:** **Arthritis** consumes the largest share of inpatient capacity at **`65,271` bed-days** (`15.53` days average), followed closely by **Hypertension** at **`64,385` bed-days** (`15.54` days average). Together, these two conditions account for **`129,656` bed-days**, underscoring the need for strong baseline ward and rehabilitation capacity for musculoskeletal and cardiovascular care.
-* **Longest Average Stays Occur in Asthma and Cancer:** **Asthma** records the longest average stay at **`15.58` days** (`63,297` total bed-days), closely followed by **Cancer** at **`15.56` days** (`63,184` total bed-days). Longer per-patient stays tie up beds increasing ward congestion risk when admissions surge.
+* **Total Bed Demand Is Led by Arthritis and Hypertension:** **Arthritis** consumes the largest share of inpatient capacity at **`65,271` bed-days** (`15.53` days average), followed closely by **Hypertension** at **`64,385` bed-days** (`15.54` days average). Together, these two conditions account for **`129,656` bed-days**.
+  
+* **Longest Average Stays Occur in Asthma and Cancer:** **Asthma** records the longest average stay at **`15.58` days** (`63,297` total bed-days), closely followed by **Cancer** at **`15.56` days** (`63,184` total bed-days). Longer patient bed stays tie up beds increasing ward congestion risk when admissions surge.
+  
 * **Diabetes** has the shortest average stay at **`15.35` days** (`62,504` total bed-days), while **Obesity** records the lowest cumulative bed-days at **`62,219`** (`15.41` days average).
-* **Balanced Multi-Condition Demand Requires Flexible Resource Allocation:** With only **`3,052` bed-days** separating the highest condition (**Arthritis**, `65,271`) from the lowest (**Obesity**, `62,219`)—and all average stays falling within a narrow **`0.23`-day** band (`15.35` to `15.58` days)—the hospital faces consistent demand across all six conditions.
+
 
 
 
 ### 2. Bed Capacity & Length of Stay by Age Group
 
-Across the **24,579** analyzed adult admissions (**380,860** total bed-days and an overall average stay of **15.50 days**), inpatient bed demand is heavily concentrated in the **`65+`** senior cohort, followed by the **`18–35`** young adult cohort.
+Across the **24,579** analyzed adult admissions (**380,860** total bed-days and an overall average stay of **15.50 days**), inpatient bed demand is heavily concentrated in the **`65+`** senior group, followed by the **`18–35`** young adult age group.
 
 | Age Group | Number of Admissions | Total Bed Stay (Bed-Days) | Average Bed Stay (Days) |
 | :--- | :---: | :---: | :---: |
@@ -167,7 +169,7 @@ Across the **24,579** analyzed adult admissions (**380,860** total bed-days and 
 #### Key Hospital Findings 
 * **Seniors (`65+`) Drive the Heaviest Overall Bed Demand:** The **`65+`** group has the highest admission count (**`7,279`**), the largest  bed occupancy (**`113,162` bed-days**), and the longest average stay (**`15.55` days**).
   
-* **Young Adults (`18–35`) Rank Second Through High Admission Volume:** The **`18–35`** cohort accounts for the second-highest admissions (**`6,371`**) and total bed stay (**`98,184` bed-days**), despite having the fastest bed turnover (**`15.41` days** average stay). Together, **`65+`** and **`18–35`** account for **`211,346` bed-days**—more than half of all inpatient bed occupancy.
+* **Young Adults (`18–35`) Rank Second Through High Admission Volume:** The **`18–35`** age group accounts for the second-highest admissions (**`6,371`**) and total bed stay (**`98,184` bed-days**), despite having the fastest bed turnover (**`15.41` days** average stay). Together, **`65+`** and **`18–35`** account for **`211,346` bed-days**—more than half of all inpatient bed occupancy.
 * **Middle-Aged (`36–50`) and Older Adults (`51–65`) :** Both show nearly identical admission counts (**`5,456`** vs. **`5,473`**) and cumulative bed-days (**`84,816`** vs. **`84,698`**). Notably, **`36–50`** patients match seniors in average stay length (**`15.55` days**), indicating that while they are admitted less frequently, their inpatient episodes require comparable recovery durations.
 
 
@@ -175,7 +177,7 @@ Across the **24,579** analyzed adult admissions (**380,860** total bed-days and 
 
 ### 3. Unscheduled vs. Planned Admission Capacity (`Admission Type`)
 
-Across the **24,579** analyzed admissions, patient intake is split nearly evenly across the three admission categories. (`65.91%`) of total hospital demand is unscheduled** (`Emergency` + `Urgent`) compared to  (`34.09%`) planned** (`Elective`).
+Across the **24,579** analyzed admissions, patient intake is split  across the three admission categories. (`65.91%`) of total hospital demand is unscheduled** (`Emergency` + `Urgent`) compared to  (`34.09%`) planned** (`Elective`).
 
 | Admission Type | Number of Admissions | Percentage of Admissions |
 | :--- | :---: | :---: |
@@ -230,9 +232,9 @@ Across the **24,579** analyzed admissions (**630,586,250.89** in total billed ch
 | **Grand Total** | **`630,586,250.89`** | **`25,655.49`** |
 
 #### Key Hospital Findings 
-* **Penicillin** generates the highest total billing at **`127,802,734.63`**
+* **Penicillin** generates the highest total billing Amount at **`127,802,734.63`**
   
-* **Paracetamol Has the Highest Average Bill, While Lipitor Has the Lowest:** **Paracetamol** records the highest average billing per admission at **`25,948.62`** (`126,681,140.11` total), followed by **Aspirin** (**`25,822.35`**) and **Ibuprofen** (**`25,787.84`**). **Lipitor** has the lowest average billing at **`25,145.33`** (`125,098,000.76` total)
+* **Paracetamol Has the Highest Average Billing Amount While Lipitor Has the Lowest:** **Paracetamol** records the highest average billing amount per admission at **`25,948.62`** (`126,681,140.11` total), followed by **Aspirin** (**`25,822.35`**) and **Ibuprofen** (**`25,787.84`**). **Lipitor** has the lowest average billing amount at **`25,145.33`** (`125,098,000.76` total)
   
 
 
@@ -252,10 +254,10 @@ Across the **24,579** analyzed admissions (**630,586,250.90** in total billing a
 | **Grand Total** | **`630,586,250.90`** | **`25,655.49`** | **`24,579`** |
 
 #### Key Findings
-* **`65+` and `18–35` Lead Total Billing:** **`65+`** generates the highest total billing at **`186,285,403.50`** (`7,279` admissions), followed by **`18–35`** at **`163,100,492.30`** (`6,371` admissions). Together, these two groups account for **`349,385,895.80`** (`55.41%`) of total billing.
-* **Admission Volume Drives Total Billing:** Average billing per admission varies by only **`149.61`** across all age groups (`25,592.17` to `25,741.78`). Higher total billing in **`65+`** and **`18–35`** is therefore driven by higher admission volume (`7,279` and `6,371`) rather than higher average bills per admission.
+* **`65+` and `18–35` Lead Total Billing: Amount ** **`65+`** generates the highest total billing at **`186,285,403.50`** (`7,279` admissions), followed by **`18–35`** at **`163,100,492.30`** (`6,371` admissions). Together, these two groups account for **`349,385,895.80`** (`55.41%`) of total billing Amount.
+* **Admission Volume Drives Total Billing: Amount ** Average billing amount per admission varies by only **`149.61`** across all age groups (`25,592.17` to `25,741.78`). Higher total billing Amount in **`65+`** and **`18–35`** is therefore driven by higher admission volume (`7,279` and `6,371`) rather than higher average bills per admission.
   
-* **`51–65` and `36–50` Have the Highest Average Billing:** **`51–65`** records the highest average billing per admission at **`25,741.78`** (`140,884,786.00` total across `5,473` admissions), followed closely by **`36–50`** at **`25,717.66`** (`140,315,569.10` total across `5,456` admissions), while **`65+`** records the lowest average billing at **`25,592.17`**.
+* **`51–65` and `36–50` Have the Highest Average Billing: Amount ** **`51–65`** records the highest average billing Amount per admission at **`25,741.78`** (`140,884,786.00` total across `5,473` admissions), followed closely by **`36–50`** at **`25,717.66`** (`140,315,569.10` total across `5,456` admissions), while **`65+`** records the lowest average billing amount at **`25,592.17`**.
 
 
 
