@@ -111,8 +111,8 @@ This project uses a multi-stage analytical workflow combining spreadsheet prepar
 1. **`TRIM()` & `PROPER()`:** Used to clean excess spaces and standardize text casing across patient names and facility labels.
 2. **`IF()`:** Used to apply conditional logic when categorizing age brackets (`Age_Group`) and evaluating billing/date rules.
 3. **`COUNT()` & `COUNTIF()`:** Used to count admissions across medical conditions, admission types, age groups, insurance providers, test outcomes, and doctors.
-4. **`SUM()` & `SUMIF()`:** Used to calculate total billed Amount.
-5. **`AVERAGE`:** Used to compute average length of stay and average billing per admission across clinical, demographic, payer, and physicians.
+4. **`SUM()` :** Used to calculate total billed Amount, total admission.
+5. **`AVERAGE`:** Used to compute average length of stay and average billing per admission across insurance payer, and physicians.
 6. **Pivot Tables:** Used to summarize, filter, sort, and admission volume, bed-days, length of stay, and billing amounts for hospital capacity and insurer.
 
 ### SQL Expressions / Logic and Purpose in Analysis
@@ -308,4 +308,38 @@ Across all five insurance providers (**24,579** total admissions), total billing
 * **Highest Average Billing Amount:** **Aetna** has the highest average billing amount at **`25,737.00`** (`25,736.99682`), which is **`81.51`** above the grand total average (`25,655.48846`), followed by **UnitedHealthcare** at **`25,686.02`** (`25,686.02344`) and **Cigna** at **`25,669.14`** (`25,669.13573`).
 * **Lowest Average Billing Amount:** **Blue Cross** has the lowest average billing amount at **`25,568.47`** (`25,568.47059`), which is **`168.53`** lower than **Aetna** and **`87.02`** below the grand total average (`25,655.48846`), below **Medicare** at **`25,617.71`** (`25,617.70813`).
 
+
+
+### 9. Length of Stay, Admissions, and Billing by Top 16 Doctors
+
+Across the top 16 doctors (**130** total admissions), total length of stay is **`1,924`** with an overall average length of stay of **`14.8`** and a total billing amount of **`3,273,910.55`**.
+
+| Doctors | Total Length of Stay | Average of Length of Stay | Number of Admissions | Total Billing Amount |
+| :--- | :---: | :---: | :---: | :---: |
+| **Michael Smith** | `170` | `15.45` | `11` | `309,027.08` |
+| **William Johnson** | `152` | `21.71` | `7` | `219,304.95` |
+| **Robert Smith** | `146` | `16.22` | `9` | `273,241.71` |
+| **Michael Johnson** | `141` | `17.63` | `8` | `182,262.34` |
+| **Melissa Smith** | `139` | `19.86` | `7` | `197,992.33` |
+| **Michael Williams** | `137` | `17.13` | `8` | `114,350.83` |
+| **Matthew Smith** | `131` | `13.10` | `10` | `251,879.10` |
+| **John Smith** | `128` | `11.64` | `11` | `313,339.36` |
+| **Christopher Williams** | `114` | `16.29` | `7` | `182,084.70` |
+| **James Smith** | `113` | `14.13` | `8` | `236,629.44` |
+| **Rachel Smith** | `110` | `15.71` | `7` | `159,712.73` |
+| **Daniel Smith** | `100` | `14.29` | `7` | `179,135.80` |
+| **Christopher Smith** | `97` | `10.78` | `9` | `215,062.55` |
+| **Daniel Johnson** | `90` | `12.86` | `7` | `159,051.41` |
+| **David Johnson** | `80` | `11.43` | `7` | `185,568.75` |
+| **Michael Davis** | `76` | `10.86` | `7` | `95,267.47` |
+| **Grand Total** | **`1,924`** | **`14.8`** | **`130`** | **`3,273,910.55`** |
+
+#### Key Findings
+* **Highest & Lowest Total Length of Stay:** **Michael Smith** has the highest total length of stay for patients at **`170`** (`11` admissions), followed by **William Johnson** at **`152`** (`7` admissions) and **Robert Smith** at **`146`** (`9` admissions). **Michael Davis** has the lowest total length of stay for patients at **`76`** (`7` admissions), which is **`94`** lower than **Michael Smith**.
+  
+* **Highest & Lowest Average Length of Stay:** **William Johnson** has the highest average length of stay for patients at **`21.71`** (`152` across `7` admissions), followed by **Melissa Smith** at **`19.86`** (`139` across `7` admissions). **Christopher Smith** has the lowest average length of stay for patients at **`10.78`** (`97` across `9` admissions), which is **`10.93`** lower than **William Johnson**
+  
+* **Highest & Lowest Admissions:** **Michael Smith** and **John Smith** are tied for the highest number of admissions at **`11`** each, followed by **Matthew Smith** at **`10`**, while eight doctors are tied at the lowest count of **`7`** admissions (**William Johnson**, **Melissa Smith**, **Christopher Williams**, **Rachel Smith**, **Daniel Smith**, **Daniel Johnson**, **David Johnson**, and **Michael Davis**).
+  
+* **Highest & Lowest Total Billing Amount:** **John Smith** has the highest total billing amount at **`313,339.36`** (`11` admissions), followed closely by **Michael Smith** at **`309,027.08`** (`11` admissions) and **Robert Smith** at **`273,241.71`** (`9` admissions). **Michael Davis** has the lowest total billing amount at **`95,267.47`** (`7` admissions), which is **`218,071.89`** lower than **John Smith**.
 
