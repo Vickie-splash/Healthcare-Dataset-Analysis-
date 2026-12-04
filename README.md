@@ -261,3 +261,33 @@ Across the **24,579** analyzed admissions (**630,586,250.90** in total billing a
 
 
 
+### 7. Billing Performance & Admissions by Medical Condition
+
+Across all six medical conditions (**24,579** total admissions), total billing Amount is **`630,586,250.90`** with an overall average billing amount of **`25,655.49`** (`25,655.48846`).
+
+| Medical Condition | Total Billing Amount | Average Billing Amount | Number of Admissions |
+| :--- | :---: | :---: | :---: |
+| **Arthritis** | `107,172,209.60` | `25,505.05` (`25,505.0475`) | `4,202` |
+| **Hypertension** | `105,892,060.70` | `25,559.27` (`25,559.27122`) | `4,143` |
+| **Asthma** | `104,896,091.10` | `25,817.40` (`25,817.39874`) | `4,063` |
+| **Diabetes** | `104,857,365.90` | `25,750.83` (`25,750.8266`) | `4,072` |
+| **Obesity** | `104,661,947.50` | `25,919.25` (`25,919.25396`) | `4,038` |
+| **Cancer** | `103,106,576.20` | `25,389.45` (`25,389.45486`) | `4,061` |
+| **Grand Total** | **`630,586,250.90`** | **`25,655.49`** (`25,655.48846`) | **`24,579`** |
+
+#### Key Findings
+* **Highest Total Billing Amount & Admissions:** **Arthritis** has the highest total billing amount at **`107,172,209.60`** and the highest number of admissions at **`4,202`**, followed by **Hypertension** at **`105,892,060.70`** and **`4,143`** admissions.
+* **Lowest Total Billing Amount & Admissions:** **Cancer** has the lowest total billing amount at **`103,106,576.20`** (`4,065,633.40` below **Arthritis**), while **Obesity** has the lowest number of admissions at **`4,038`** (`164` fewer than **Arthritis**).
+  
+* **Highest Average Billing Amount:** **Obesity** has the highest average billing amount at **`25,919.25`** (`25,919.25396`), which is **`263.77`**  followed by **Asthma** at **`25,817.40`** (`25,817.39874`) and **Diabetes** at **`25,750.83`** (`25,750.8266`).
+  
+* **Lowest Average Billing Amount:** **Cancer** has the lowest average billing amount at **`25,389.45`** (`25,389.45486`).
+
+
+
+
+
+
+
+
+
