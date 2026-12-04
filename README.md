@@ -216,23 +216,7 @@ Across the **24,579** analyzed admissions with notable seasonal peaks in **Augus
   
 
 
-### 5. Billing Performance by Medication
 
-Across the **24,579** analyzed admissions (**630,586,250.89** in total billed charges and an overall average bill of **25,655.49**), total billing is distributed evenly across all five medications (each contributing roughly **20%** of total revenue), with **Penicillin** leading cumulative billing and **Paracetamol** recording the highest average bill per admission.
-
-| Medications | Total Billing Amount | Average Billing Amount |
-| :--- | :---: | :---: |
-| **Penicillin** | `127,802,734.63` | `25,586.13` |
-| **Ibuprofen** | `126,721,422.45` | `25,787.84` |
-| **Paracetamol** | `126,681,140.11` | `25,948.62` |
-| **Lipitor** | `125,098,000.76` | `25,145.33` |
-| **Aspirin** | `124,282,952.94` | `25,822.35` |
-| **Grand Total** | **`630,586,250.89`** | **`25,655.49`** |
-
-#### Key Hospital Findings 
-* **Penicillin** generates the highest total billing at **`127,802,734.63`**
-  
-* **Paracetamol Has the Highest Average Bill, While Lipitor Has the Lowest:** **Paracetamol** records the highest average billing per admission at **`25,948.62`** (`126,681,140.11` total), followed by **Aspirin** (**`25,822.35`**) and **Ibuprofen** (**`25,787.84`**). **Lipitor** has the lowest average billing at **`25,145.33`** (`125,098,000.76` total)
   
 
 
