@@ -237,9 +237,11 @@ Across the **24,579** analyzed admissions (**630,586,250.89** in total billed ch
 
 
 
+
+
 ### 6. Billing Performance by Age Group
 
-Across the **24,579** analyzed admissions (**630,586,250.90** in total billed charges and an overall average bill of **25,655.49**), highest revenue is led by the **`65+`** and **`18–35`** through higher admission numbers, while average billing per admission has less variability across all age groups (`25,592.17` to `25,741.78`).
+Across the **24,579** analyzed admissions (**630,586,250.90** in total billing and an overall average bill of **25,655.49**), cumulative billing is led by the **`65+`** and **`18–35`** age groups due to their higher admission counts, while average billing per admission stays nearly identical across all four groups.
 
 | Age Group | Total Billing Amount | Average Billing Amount | Admissions |
 | :--- | :---: | :---: | :---: |
@@ -249,14 +251,11 @@ Across the **24,579** analyzed admissions (**630,586,250.90** in total billed ch
 | **36–50** | `140,315,569.10` | `25,717.66` | `5,456` |
 | **Grand Total** | **`630,586,250.90`** | **`25,655.49`** | **`24,579`** |
 
-#### Key Hospital Findings 
-* **Seniors (`65+`) and Young Adults (`18–35`) :** The **`65+`** cohort leads total billed charges at **`186,285,403.50`** (`29.54%`) across **`7,279` admissions**, followed by **`18–35`** at **`163,100,492.30`** (`25.86%`) across **`6,371` admissions**. Together, these two groups account for **`349,385,895.80`** in total hospital billing.
+#### Key Findings
+* **`65+` and `18–35` Lead Total Billing:** **`65+`** generates the highest total billing at **`186,285,403.50`** (`7,279` admissions), followed by **`18–35`** at **`163,100,492.30`** (`6,371` admissions). Together, these two groups account for **`349,385,895.80`** (`55.41%`) of total billing.
+* **Admission Volume Drives Total Billing:** Average billing per admission varies by only **`149.61`** across all age groups (`25,592.17` to `25,741.78`). Higher total billing in **`65+`** and **`18–35`** is therefore driven by higher admission volume (`7,279` and `6,371`) rather than higher average bills per admission.
   
-* **Patient Volume Drives Revenue :** Average billing per admission sits within a narrow  range across all four age groups—from **`25,592.17`** (`65+`) to **`25,741.78`** (`51–65`). 
-* **Middle-Aged Cohorts (`51–65` and `36–50`):** Patients aged **`51–65`** post the highest average bill per admission at **`25,741.78`** (`140,884,786.00` total across `5,473` admissions), followed closely by **`36–50`** at **`25,717.66`** (`140,315,569.10` total across `5,456` admissions).
-
-
-
+* **`51–65` and `36–50` Have the Highest Average Billing:** **`51–65`** records the highest average billing per admission at **`25,741.78`** (`140,884,786.00` total across `5,473` admissions), followed closely by **`36–50`** at **`25,717.66`** (`140,315,569.10` total across `5,456` admissions), while **`65+`** records the lowest average billing at **`25,592.17`**.
 
 
 
