@@ -419,7 +419,7 @@ Yet John Smith generates the highest total billing (**313,339.36**) with a much 
 
 ### 6. Monthly & Seasonal Admission Trends
 
-* **Admission Volume jumps directly from its lowest point in **February (1,898)** to its second-highest peak in **March (2,138)** in 30 days before dropping back down in **April (1,942)**.
+* **Admission Volume jumps directly from its lowest point in **February (1,898)** to its second highest peak in **March (2,138)** in 30 days before dropping back down in **April (1,942)**.
 * **Optimal Windows for Maintenance and Staff Leave:** **February (1,898)** and **April (1,942)** offer the clearest low volume windows for scheduling equipment maintenance, ward renovations, and staff leave, whereas **August**, **March**, and **January** require full staffing.
 
 ---
@@ -449,8 +449,8 @@ Yet John Smith generates the highest total billing (**313,339.36**) with a much 
 * **Match Ward Workflows to Patient Age Groups:** Set up stronger discharge planning and long-stay support for **Seniors (65+)** (**113,162** bed-days; **15.55**-day average stay), while creating faster admission and discharge processes for **Young Adults (18–35)** (**98,184** bed-days; **15.41**-day average stay).
 * **Protect Scheduled Surgeries from Unplanned Arrivals:** Because **65.91%** (**16,200**) of admissions arrive without an appointment and **Urgent** cases (**33.49%**) slightly outnumber **Emergency** cases (**32.42%**), set aside dedicated beds for scheduled procedures and direct urgent cases to outpatient clinics so planned care is not canceled.
 * **Plan Staffing and Maintenance Around Monthly Demand:** Ensure full staffing ahead of **March (2,138)** and during busy months like **August (2,212)** and **January**. Schedule equipment repairs and staff leave during slower months like **February** and **April (1,942)**.
-* **Control Pharmacy Costs Through Bulk Purchasing:** Since average patient bills vary by only **3.1%** across medications (**25,145.33** to **25,948.62**) and **Penicillin** leads total billing (**127.80M**) due to high usage, review prescribing habits and negotiate bulk discounts for top-used drugs.
-* **Maintain Strong Relationships Across All Insurance Providers:** Keep balanced contracts with all five insurers, since each brings in roughly **20%** of total revenue and bills nearly the same amount per patient (**25,568.47** to **25,737.00**, less than **0.7%** difference) across both commercial insurers and **Medicare**, while continuing to support strong patient volume from top partners like **Cigna**.
+* **Control Pharmacy Costs Through Bulk Purchasing:** Since average patient bills vary by only **3.1%** across medications (**25,145.33** to **25,948.62**) and **Penicillin** leads total billing (**127.80M**) due to high usage, review prescribing habits and negotiate bulk discounts for top used drugs.
+* **Maintain Strong Relationships Across All Insurance Providers:** Keep balanced contracts with all five insurers, since each brings in roughly same( average* billing Amount **25,568.47** to **25,737.00**, less than **0.7%** difference) across both commercial insurers and **Medicare**, while continuing to support strong patient volume from top partners like **Cigna**.
 
 
 
@@ -461,6 +461,14 @@ Yet John Smith generates the highest total billing (**313,339.36**) with a much 
 * **Missing Details on Illness Severity:** While the data lists main conditions (like Arthritis and Hypertension) and admission urgency, it does not show how severely ill a patient was, whether they had multiple conditions, or if they needed complex surgery.all of which explain why some visits cost more or last longer.
 
 * **Cannot Track Repeat Visits by the Same Patient:** Each admission is recorded separately without linking back to the same individual, making it impossible to see how often patients return after discharge or measure long-term recovery outcomes.
+
+
+
+
+
+### Conclusion
+
+Across **24,579** analyzed admissions (**630,586,250.89** in total billing and **380,860** total bed-days), hospital revenue and bed occupancy are driven primarily by **patient volume rather than longer hospital stays . While revenue remains evenly balanced across medications and insurance providers, **65.91%** of bed capacity is absorbed by unscheduled Urgent and Emergency arrivals and over half of all inpatient bed-days are concentrated among **Seniors (65+)** and **Young Adults (18–35)**, alongside **Arthritis** and **Hypertension**. Improving discharge speed, protecting capacity for scheduled procedures, and strengthening preventative outpatient care for high-demand patient groups provide the clearest path to optimizing bed utilization and sustaining revenue growth.
 
 
 
