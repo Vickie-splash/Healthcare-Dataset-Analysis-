@@ -209,13 +209,30 @@ Across the **24,579** analyzed admissions with notable seasonal peaks in **Augus
 | **Dec** | `2,029` | `8.26%` |
 | **Grand Total** | **`24,579`** | **`100.00%`** |
 
-#### Key Hospital Insights
+#### Key Hospital Findings 
 * **August and March Drive the Highest Admission Surges:** **August** is the busiest month with **`2,212` admissions**. *March** ranks second at **`2,138` admissions** (`8.70%`), followed by **January** (`2,090`; `8.50%`)
   
 * **February and April Record the Lowest Intake:** **February** has the lowest volume at **`1,898` admissions** (`7.72%`, followed by **April** (`1,942`; `7.90%`) and **September** (`1,982`; `8.06%`).
   
 
 
+### 5. Billing Performance by Medication
+
+Across the **24,579** analyzed admissions (**630,586,250.89** in total billed charges and an overall average bill of **25,655.49**), total billing is distributed evenly across all five medications (each contributing roughly **20%** of total revenue), with **Penicillin** leading cumulative billing and **Paracetamol** recording the highest average bill per admission.
+
+| Medications | Total Billing Amount | Average Billing Amount |
+| :--- | :---: | :---: |
+| **Penicillin** | `127,802,734.63` | `25,586.13` |
+| **Ibuprofen** | `126,721,422.45` | `25,787.84` |
+| **Paracetamol** | `126,681,140.11` | `25,948.62` |
+| **Lipitor** | `125,098,000.76` | `25,145.33` |
+| **Aspirin** | `124,282,952.94` | `25,822.35` |
+| **Grand Total** | **`630,586,250.89`** | **`25,655.49`** |
+
+#### Key Hospital Findings 
+* **Penicillin** generates the highest total billing at **`127,802,734.63`**
+  
+* **Paracetamol Has the Highest Average Bill, While Lipitor Has the Lowest:** **Paracetamol** records the highest average billing per admission at **`25,948.62`** (`126,681,140.11` total), followed by **Aspirin** (**`25,822.35`**) and **Ibuprofen** (**`25,787.84`**). **Lipitor** has the lowest average billing at **`25,145.33`** (`125,098,000.76` total)
   
 
 
@@ -224,3 +241,6 @@ Across the **24,579** analyzed admissions with notable seasonal peaks in **Augus
 
 
 
+
+
+.
