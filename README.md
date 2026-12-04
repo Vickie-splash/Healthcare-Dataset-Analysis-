@@ -289,5 +289,23 @@ Across all six medical conditions (**24,579** total admissions), total billing A
 
 
 
+### 8. Billing Performance & Admissions by Insurance Provider
+
+Across all five insurance providers (**24,579** total admissions), total billing is **`630,586,250.90`** with an overall average billing amount of **`25,655.49`** (`25,655.48846`).
+
+| Insurance Provider | Total Billing Amount | Average Billing Amount | Number of Admissions |
+| :--- | :---: | :---: | :---: |
+| **Cigna** | `127,395,920.70` | `25,669.14` (`25,669.13573`) | `4,963` |
+| **UnitedHealthcare** | `126,811,897.70` | `25,686.02` (`25,686.02344`) | `4,937` |
+| **Blue Cross** | `126,461,655.60` | `25,568.47` (`25,568.47059`) | `4,946` |
+| **Aetna** | `125,056,067.60` | `25,737.00` (`25,736.99682`) | `4,859` |
+| **Medicare** | `124,860,709.40` | `25,617.71` (`25,617.70813`) | `4,874` |
+| **Grand Total** | **`630,586,250.90`** | **`25,655.49`** (`25,655.48846`) | **`24,579`** |
+
+#### Key Findings
+* **Highest Total Billing & Admissions:** **Cigna** has the highest total billing amount at **`127,395,920.70`** and the highest number of admissions at **`4,963`**, followed by **UnitedHealthcare** in total billing at **`126,811,897.70`** (`4,937` admissions) and **Blue Cross** in admissions at **`4,946`** (`126,461,655.60` total billing).
+* **Lowest Total Billing & Admissions:** **Medicare** has the lowest total billing amount at **`124,860,709.40`** (`4,874` admissions), which is **`2,535,211.30`** below **Cigna**, while **Aetna** has the lowest number of admissions at **`4,859`** (`104` fewer than **Cigna**).
+* **Highest Average Billing Amount:** **Aetna** has the highest average billing amount at **`25,737.00`** (`25,736.99682`), which is **`81.51`** above the grand total average (`25,655.48846`), followed by **UnitedHealthcare** at **`25,686.02`** (`25,686.02344`) and **Cigna** at **`25,669.14`** (`25,669.13573`).
+* **Lowest Average Billing Amount:** **Blue Cross** has the lowest average billing amount at **`25,568.47`** (`25,568.47059`), which is **`168.53`** lower than **Aetna** and **`87.02`** below the grand total average (`25,655.48846`), below **Medicare** at **`25,617.71`** (`25,617.70813`).
 
 
