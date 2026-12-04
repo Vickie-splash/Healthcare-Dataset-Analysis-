@@ -165,7 +165,8 @@ Across the **24,579** analyzed adult admissions (**380,860** total bed-days and 
 | **Grand Total** | **`24,579`** | **`380,860`** | **`15.50`** |
 
 #### Key Hospital Findings 
-* **Seniors (`65+`) Drive the Heaviest Overall Bed Demand:** The **`65+`** group has the highest admission count (**`7,279`**), the largest  bed occupancy (**`113,162` bed-days**), and the longest average stay (**`15.55` days**). Because seniors generate both high arrival volume and longer stays, geriatric ward capacity and post-acute discharge coordination are critical priorities.
+* **Seniors (`65+`) Drive the Heaviest Overall Bed Demand:** The **`65+`** group has the highest admission count (**`7,279`**), the largest  bed occupancy (**`113,162` bed-days**), and the longest average stay (**`15.55` days**).
+  
 * **Young Adults (`18–35`) Rank Second Through High Admission Volume:** The **`18–35`** cohort accounts for the second-highest admissions (**`6,371`**) and total bed stay (**`98,184` bed-days**), despite having the fastest bed turnover (**`15.41` days** average stay). Together, **`65+`** and **`18–35`** account for **`211,346` bed-days**—more than half of all inpatient bed occupancy.
 * **Middle-Aged (`36–50`) and Older Adults (`51–65`) :** Both show nearly identical admission counts (**`5,456`** vs. **`5,473`**) and cumulative bed-days (**`84,816`** vs. **`84,698`**). Notably, **`36–50`** patients match seniors in average stay length (**`15.55` days**), indicating that while they are admitted less frequently, their inpatient episodes require comparable recovery durations.
 
@@ -185,8 +186,6 @@ Across the **24,579** analyzed admissions, patient intake is split nearly evenly
 
 #### Key Hospital Insights
 * **About(`65.91%`) of Bed Capacity  Accommodate Unscheduled Demand:** Combining **Urgent** (**`8,232`** admissions; **`33.49%`**) and **Emergency** (**`7,968`** admissions; **`32.42%`**) produces **`16,200` unscheduled admissions**.
-
-Because these patients arrive immediately or within short clinical timeframes without advance booking, the hospital must ring-fence roughly **two-thirds of its flexible bed and acute triage capacity** to prevent emergency department boarding and ward gridlock.
 
 
   
