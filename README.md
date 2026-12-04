@@ -71,11 +71,11 @@ To ensure analytical reproducibility, the raw dataset underwent a multi-step tra
 
 ### 1. Worksheet Architecture & Row Retention
 * **Imported `healthcare_dataset.csv` (`A1:O55501`, `55,500` rows × `15` columns)** into `Raw_Data` as an unaltered baseline. Created `Clean_Data` (`A1:Q55501`) to execute text standardization
-* **Analysis-Ready Dataset (`Final_Data`):** Extracted **`54,860` validated records** (`A1:Q54861`) into `Final_Data` after removing **`534` exact duplicate rows** and **`106` negative billing records** (`Billing Amount <= $0`).
+* **Analysis Ready Dataset (`Final_Data`):** Extracted **`54,860` validated records** (`A1:Q54861`) into `Final_Data` after removing **`534` exact duplicate rows** and **`106` negative billing records** (`Billing Amount <= 0`).
 
 ### 2. Baseline Rule Checks & Text Standardization
-* **Completeness & Uniqueness:** Audited columns `A:O` for missing/blank cells (`0` found) and exact duplicate rows (`534` found and removed, leaving `54,966` unique records).
-* **Text & Facility Standardization:**
+* **Completeness :** checked columns `A:O` for missing/blank cells (`0` found) and exact duplicate rows (`534` found and removed, leaving `54,966` unique records).
+* **Text Standardization:**
   * Standardized mixed-case patient names in `Name` using `TRIM(PROPER())` across all `55,500` records (e.g., `Bobby JacksOn` $\rightarrow$ `Bobby Jackson`).
   * Cleaned `4,776+` inconsistent `Hospital` entries by stripping extra whitespace, trailing punctuation (`,`, `.`, `-`), and stray leading or trailing `"and"` connectors.
 * **Financial & Date Consistency:**
@@ -98,21 +98,21 @@ Standardized continuous patient attributes to support Excel Pivot Table grouping
 
 ### Analytical Tools
 
-This project uses a multi-stage analytical workflow combining spreadsheet preparation and Pivot Table analysis, relational SQL querying, and interactive Power BI reporting across a **55,500-row × 15-column** healthcare dataset (`healthcare_dataset.csv`, `54,860` validated rows × `17` columns post-cleaning).
+This project uses a multi-stage analytical workflow combining Excel and Pivot Table analysis, SQL querying, and interactive Power BI reporting across a **55,500-row × 15-column** healthcare dataset (`healthcare_dataset.csv`, `54,860` validated rows × `17` columns post-cleaning).
 
 | Stage | Tool | Core Activities & Deliverables |
 | :--- | :--- | :--- |
-| **1. Data Preparation & Exploratory Analysis** | **Microsoft Excel** (`Raw_Data`, `Clean_Data`, `Final_Data`, `PivotTables`) | Imported `healthcare_dataset.csv`; standardized names and hospital labels; removed `534` duplicates and `106` negative billing records; engineered `Length_of_Stay` and `Age_Group`; built Pivot Tables for bed capacity, insurer billing, facilities, medications, test results, and physician workload. |
+| **1. Data Preparation & Exploratory Analysis** | **Microsoft Excel** (`Raw_Data`, `Clean_Data`, `Final_Data`, `PivotTables`) | Imported `healthcare_dataset.csv`; standardized names and hospital labels; removed `534` duplicates and `106` negative billing records; created`Length_of_Stay` and `Age_Group` column; built Pivot Tables for length of stay, insurer, provider, medications, test results, and physician workload. |
 | **2. Operational & Revenue Querying** | **SQL** | Queried the cleaned admission records to aggregate admissions, total and average length of stay (bed-days), total and average billing amounts, and subgroup breakdowns across conditions, payers, age bands, and facilities. |
 | **3. Interactive Visualization** | **Microsoft Power BI** | Modeled the cleaned dataset to build interactive executive dashboards, KPI cards (`Total Patients`, `Total Billing`, `Average Billing per Patient`, `Average Length of Stay`), and cross-filtering visuals across time, demographics, care settings, and insurers. |
 
 ### Excel Functions and Tools Used
 
 1. **`TRIM()` & `PROPER()`:** Used to clean excess spaces and standardize text casing across patient names and facility labels.
-2. **`IF()`:** Used to apply conditional logic when categorizing age brackets (`Age_Group`) and evaluating billing/date rules.
+2. **`IF()`:** Used to apply conditional logic when categorizing age brackets (`Age_Group`) .
 3. **`COUNT()` & `COUNTIF()`:** Used to count admissions across medical conditions, admission types, age groups, insurance providers, test outcomes, and doctors.
 4. **`SUM()` :** Used to calculate total billed Amount, total admission.
-5. **`AVERAGE`:** Used to compute average length of stay and average billing per admission across insurance payer, and physicians.
+5. **`AVERAGE`:** Used to compute average length of stay and average billing per admission across insurance providers and physicians.
 6. **Pivot Tables:** Used to summarize, filter, sort, and admission volume, bed-days, length of stay, and billing amounts for hospital capacity and insurer.
 
 ### SQL Expressions / Logic and Purpose in Analysis
@@ -310,7 +310,7 @@ Across all five insurance providers (**24,579** total admissions), total billing
 
 
 
-### 9. Length of Stay, Admissions, and Billing by Top 16 Doctors
+### 9. Length of Stay, Admissions, and Billing Amount by Top 16 Doctors
 
 Across the top 16 doctors (**130** total admissions), total length of stay is **`1,924`** with an overall average length of stay of **`14.8`** and a total billing amount of **`3,273,910.55`**.
 
@@ -342,4 +342,37 @@ Across the top 16 doctors (**130** total admissions), total length of stay is **
 * **Highest & Lowest Admissions:** **Michael Smith** and **John Smith** are tied for the highest number of admissions at **`11`** each, followed by **Matthew Smith** at **`10`**, while eight doctors are tied at the lowest count of **`7`** admissions (**William Johnson**, **Melissa Smith**, **Christopher Williams**, **Rachel Smith**, **Daniel Smith**, **Daniel Johnson**, **David Johnson**, and **Michael Davis**).
   
 * **Highest & Lowest Total Billing Amount:** **John Smith** has the highest total billing amount at **`313,339.36`** (`11` admissions), followed closely by **Michael Smith** at **`309,027.08`** (`11` admissions) and **Robert Smith** at **`273,241.71`** (`9` admissions). **Michael Davis** has the lowest total billing amount at **`95,267.47`** (`7` admissions), which is **`218,071.89`** lower than **John Smith**.
+
+
+
+
+
+
+
+### 10. Billing Performance & Admissions by Hospital
+
+Across all 10 hospitals (**155** total admissions), total billing amount is **`4,251,871.64`** with an overall average billing amount of **`27,431.43`**.
+
+| Hospitals | Total Billing Amount | Number of Admissions | Average Billing Amount |
+| :--- | :---: | :---: | :---: |
+| **Johnson PLC** | `655,584.18` | `21` | `31,218.29` |
+| **Ltd Smith** | `465,114.51` | `20` | `23,255.73` |
+| **Smith PLC** | `452,423.50` | `16` | `28,276.47` |
+| **Johnson Inc** | `413,300.47` | `16` | `25,831.28` |
+| **LLC Johnson** | `388,163.28` | `11` | `35,287.57` |
+| **Williams LLC** | `386,224.73` | `14` | `27,587.48` |
+| **Johnson LLC** | `385,041.38` | `13` | `29,618.57` |
+| **Smith Group** | `371,192.81` | `16` | `23,199.55` |
+| **Smith Ltd** | `370,724.14` | `16` | `23,170.26` |
+| **Johnson Sons** | `364,102.64` | `12` | `30,341.89` |
+| **Grand Total** | **`4,251,871.64`** | **`155`** | **`27,431.43`** |
+
+#### Key Findings
+* **Highest & Lowest Total Billing Amount:** **Johnson PLC** has the highest total billing amount at **`655,584.18`** (`21` admissions), followed by **Ltd Smith** at **`465,114.51`** (`20` admissions) and **Smith PLC** at **`452,423.50`** (`16` admissions). **Johnson Sons** has the lowest total billing amount at **`364,102.64`** (`12` admissions), which is **`291,481.54`** lower than **Johnson PLC**.
+  
+* **Highest & Lowest Number of Admissions:** **Johnson PLC** has the highest number of admissions at **`21`**, followed by **Ltd Smith** at **`20`**, while four hospitals are tied at **`16`** admissions each (**Johnson Inc**, **Smith Group**, **Smith Ltd**, and **Smith PLC**). **LLC Johnson** has the lowest number of admissions at **`11`** (`10` fewer than **Johnson PLC**).
+* **Highest & Lowest Average Billing Amount:** **LLC Johnson** has the highest average billing amount at **`35,287.57`** (`388,163.28` across `11` admissions), which is **`7,856.14`** above the grand total average (`27,431.43`), followed by **Johnson PLC** at **`31,218.29`**. **Smith Ltd** has the lowest average billing amount at **`23,170.26`** (`370,724.14` across `16` admissions), which is **`12,117.31`** lower than **LLC Johnson** and **`4,261.17`** below the grand total average (`27,431.43`).
+
+
+  
 
