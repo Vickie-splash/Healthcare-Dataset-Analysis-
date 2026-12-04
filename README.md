@@ -462,15 +462,6 @@ Yet John Smith generates the highest total billing (**313,339.36**) with a much 
 
 
 
-* **Prioritize Discharge Speed & Bed Turnover Over Prolonged Stays:** Because longer average stays (like William Johnson's **21.71** days or Melissa Smith's **19.86** days) do not automatically generate higher total billing than  physicians (like John Smith at **313,339.36** across **11** admissions), focus on timely clinical discharges and rapid bed turnaround to maximize throughput and revenue.
-  
-* **Balance Volume and Case Value Across Facilities:** Encourage facilities with high patient volume (such as Johnson PLC and Ltd Smith) to maintain strong throughput while reviewing case mix and billing efficiency on lower-volume, high-per-stay profiles so revenue stays resilient.
-* **Target Chronic Disease Management at Arthritis and Hypertension:** Since **Arthritis** (**65,271** bed-days) and **Hypertension** (**64,385** bed-days) consume roughly **34%** of total bed capacity (**129,656** of **380,860** bed-days), strengthen outpatient follow-up, medication adherence, and preventative care for these two conditions to reduce repeat admissions.
-* **Tailor Ward & Discharge Workflows to Age Cohorts:** Build dedicated discharge planning and long-stay support for **Seniors (65+)** (**113,162** bed-days; **15.55**-day average stay), while streamlining fast-track admission and discharge pathways for **Young Adults (18–35)** (**98,184** bed-days; **15.41**-day average stay).
-* **Protect Scheduled Care Against Unscheduled Surges:** With **65.91%** (**16,200**) of admissions arriving unscheduled—and **Urgent** cases (**33.49%**) slightly outnumbering **Emergency** cases (**32.42%**)—ring-fence capacity for planned procedures and use triage or outpatient urgent pathways to keep elective care from being displaced.
-* **Time Staffing, Maintenance, and Leave Around Monthly Swings:** Lock in full staffing ahead of sharp monthly jumps—such as the **+12.6%** surge from **February (1,898)** to **March (2,138)**—as well as peak months like **August (2,212)** and **January**, while scheduling maintenance and staff leave during quieter windows in **February** and **April (1,942)**.
-* **Manage Pharmacy Costs Through Volume and Formulary Discipline:** Because average billing across medications sits within a tight **~3.1%** range (**25,145.33** to **25,948.62**) and **Penicillin** leads total billing (**127.80M**) through high prescription volume, audit high-volume prescribing patterns and negotiate bulk pricing on core medications.
-* **Protect Payer Mix and Streamline Claims Across Insurers:** Maintain balanced relationships across all five insurers since revenue (~20% per payer) and average per-admission billing (**25,568.47** to **25,737.00**, less than **0.7%** variance) are consistent across commercial and **Medicare** payers, while supporting steady patient intake from high-volume partners like **Cigna**.
 
 
   
