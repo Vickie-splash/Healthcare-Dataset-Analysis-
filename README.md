@@ -389,8 +389,8 @@ Yet John Smith generates the highest total billing (**313,339.36**) with a much 
 
 ---
 
-### 2. Hospital & Facility Revenue Dynamics
-* **High Patient Volume Drives Top Total Revenue Even When Per-Admission Billing Is Low:** Johnson PLC leads both admissions (**21**) and total billing Amount (**655,584.18**), combining high billing Amount with an average bill per admission (**31,218.29** vs. the **27,431.43** overall average). Meanwhile, Ltd Smith ranks second in total billing (**465,114.51**) strictly due to high admission volume (**20** admissions), even though its average billing Amount is low.
+### 2. Hospital Revenue Dynamics
+* **High Patient Volume Drives Top Total Revenue Even When Average Billing Amount Is Low:** Johnson PLC leads both admissions (**21**) and total billing Amount (**655,584.18**), combining high billing Amount with an average bill per admission (**31,218.29** vs. the **27,431.43** overall average). Meanwhile, Ltd Smith ranks second in total billing Amount(**465,114.51**) strictly due to high admission volume (**20** admissions), even though its average billing Amount is low.
   
 
 
@@ -419,20 +419,20 @@ Yet John Smith generates the highest total billing (**313,339.36**) with a much 
 
 ### 6. Monthly & Seasonal Admission Trends
 
-* **Admission Volume jumps directly from its lowest point in **February (1,898)** to its second-highest peak in **March (2,138)**—an immediate **+12.6%** surge (**+240** admissions) in 30 days before dropping back down in **April (1,942)**.
-* **Optimal Windows for Maintenance and Staff Leave:** **February (1,898)** and **April (1,942)** offer the clearest low-volume windows for scheduling equipment maintenance, ward renovations, and staff leave, whereas **August**, **March**, and **January** require full staffing.
+* **Admission Volume jumps directly from its lowest point in **February (1,898)** to its second-highest peak in **March (2,138)** in 30 days before dropping back down in **April (1,942)**.
+* **Optimal Windows for Maintenance and Staff Leave:** **February (1,898)** and **April (1,942)** offer the clearest low volume windows for scheduling equipment maintenance, ward renovations, and staff leave, whereas **August**, **March**, and **January** require full staffing.
 
 ---
 
 ### 7. Medication Billing Performance
-* **Revenue Is Evenly Balanced Across All Medications:** The gap between the highest-grossing medication (**Penicillin: 127.80M**) and the lowest (**Lipitor: 125.10M**) is only **~2.70M** (roughly **2.1%** difference), confirming that revenue is well-diversified rather than dependent on a single high-earning drug.
+* **Revenue Is Evenly Balanced Across All Medications:** The gap between the highest-grossing medication (**Penicillin: 127.80M**) and the lowest (**Lipitor: 125.10M**) is only **2.70M**  confirming that revenue is well diversified rather than dependent on a single high earning drug.
 * **High Prescription Volume Puts Penicillin at #1:** **Paracetamol** generates the highest average revenue per patient (**25,948.62**), yet **Penicillin** leads in total revenue (**127.80M** vs. **126.68M**), proving that Penicillin is prescribed to more patients and relies on volume as its primary revenue driver.
-* **Patient Bills Stay Consistent Regardless of Medication:** Average billing per admission varies by less than **804** across all five medications from **25,948.62** (Paracetamol) down to **25,145.33** (Lipitor), a spread of only **3.1%**. Baseline hospital stay and care costs drive patient bills far more than drug selection.
+
 
 ---
 
 ### 8. Insurance Provider (Payer) Performance
-* **Volume Drives Top-Line insurance payer Revenue:** **Aetna** records the highest average bill per patient (**25,737.00**) yet ranks lowest in admission volume (**4,859**). Meanwhile, **Cigna** leads total revenue (**127.40M**) simply by bringing in the most patients (**4,963**), showing that patient volume outweighs minor differences in average billing Amount.
+* **Admission Volume Drives  insurance Providers Revenue:** **Aetna** records the highest average bill per patient (**25,737.00**) yet ranks lowest in admission volume (**4,859**). Meanwhile, **Cigna** leads total revenue (**127.40M**) simply by bringing in the most patients (**4,963**), showing that patient volume outweighs minor differences in average billing Amount.
 
 
 
@@ -441,7 +441,7 @@ Yet John Smith generates the highest total billing (**313,339.36**) with a much 
 
 ### Recommendations
 
-### Recommendations
+
 
 * **Speed Up Discharges and Bed Turnover:** Longer hospital stays do not lead to higher total revenue. Instead, physicians who treat more patients with shorter stays, like John Smith (**313,339.36** across **11** admissions), generate the most billing. Focus on discharging patients safely and quickly to free up beds and increase patient flow.
 * **Balance High Patient Volume hich generate good Revenue:** Support high-volume facilities like Johnson PLC and Ltd Smith in keeping patient numbers high, while improving billing efficiency at lower-volume facilities so overall revenue stays stable.
@@ -452,6 +452,15 @@ Yet John Smith generates the highest total billing (**313,339.36**) with a much 
 * **Control Pharmacy Costs Through Bulk Purchasing:** Since average patient bills vary by only **3.1%** across medications (**25,145.33** to **25,948.62**) and **Penicillin** leads total billing (**127.80M**) due to high usage, review prescribing habits and negotiate bulk discounts for top-used drugs.
 * **Maintain Strong Relationships Across All Insurance Providers:** Keep balanced contracts with all five insurers, since each brings in roughly **20%** of total revenue and bills nearly the same amount per patient (**25,568.47** to **25,737.00**, less than **0.7%** difference) across both commercial insurers and **Medicare**, while continuing to support strong patient volume from top partners like **Cigna**.
 
+
+
+### Limitations
+
+* **No Cost or Profit Information:** The data only shows the billing amount of patients, not the hospital's actual expenses, insurance payouts, or unpaid bills. High billing numbers (like **313,339.36** for John Smith or **655,584.18** for Johnson PLC) show total charges, not actual profit.
+* **Small Sample Sizes for Individual Doctors and Hospitals:** Comparisons between specific doctors and hospitals are based on small patient numbers (**9** to **21** admissions each). 
+* **Missing Details on Illness Severity:** While the data lists main conditions (like Arthritis and Hypertension) and admission urgency, it does not show how severely ill a patient was, whether they had multiple conditions, or if they needed complex surgery.all of which explain why some visits cost more or last longer.
+
+* **Cannot Track Repeat Visits by the Same Patient:** Each admission is recorded separately without linking back to the same individual, making it impossible to see how often patients return after discharge or measure long-term recovery outcomes.
 
 
 
