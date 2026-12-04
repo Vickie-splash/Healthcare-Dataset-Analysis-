@@ -188,6 +188,34 @@ Across the **24,579** analyzed admissions, patient intake is split nearly evenly
 * **About(`65.91%`) of Bed Capacity  Accommodate Unscheduled Demand:** Combining **Urgent** (**`8,232`** admissions; **`33.49%`**) and **Emergency** (**`7,968`** admissions; **`32.42%`**) produces **`16,200` unscheduled admissions**.
 
 
+
+ ### 4. Monthly Admission Surge Periods
+
+Across the **24,579** analyzed admissions with notable seasonal peaks in **August** and **March** and quieter periods in **February** and **April**.
+
+| Month of Admission | Number of Admissions | Share of Annual Admissions |
+| :--- | :---: | :---: |
+| **Jan** | `2,090` | `8.50%` |
+| **Feb** | `1,898` | `7.72%` |
+| **Mar** | `2,138` | `8.70%` |
+| **Apr** | `1,942` | `7.90%` |
+| **May** | `2,032` | `8.27%` |
+| **Jun** | `2,085` | `8.48%` |
+| **Jul** | `2,076` | `8.45%` |
+| **Aug** | `2,212` | `9.00%` |
+| **Sep** | `1,982` | `8.06%` |
+| **Oct** | `2,083` | `8.47%` |
+| **Nov** | `2,012` | `8.19%` |
+| **Dec** | `2,029` | `8.26%` |
+| **Grand Total** | **`24,579`** | **`100.00%`** |
+
+#### Key Hospital Insights
+* **August and March Drive the Highest Admission Surges:** **August** is the busiest month with **`2,212` admissions**. *March** ranks second at **`2,138` admissions** (`8.70%`), followed by **January** (`2,090`; `8.50%`)
+  
+* **February and April Record the Lowest Intake:** **February** has the lowest volume at **`1,898` admissions** (`7.72%`, followed by **April** (`1,942`; `7.90%`) and **September** (`1,982`; `8.06%`).
+  
+
+
   
 
 
