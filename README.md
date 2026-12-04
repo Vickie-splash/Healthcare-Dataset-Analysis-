@@ -441,6 +441,27 @@ Yet John Smith generates the highest total billing (**313,339.36**) with a much 
 
 ### Recommendations
 
+### Recommendations
+
+* **Speed Up Discharges and Bed Turnover:** Longer hospital stays do not lead to higher total revenue. Instead, physicians who treat more patients with shorter stays, like John Smith (**313,339.36** across **11** admissions), generate the most billing. Focus on discharging patients safely and quickly to free up beds and increase patient flow.
+* **Balance High Patient Volume hich generate good Revenue:** Support high-volume facilities like Johnson PLC and Ltd Smith in keeping patient numbers high, while improving billing efficiency at lower-volume facilities so overall revenue stays stable.
+* **Focus Preventative Care on Arthritis and Hypertension:** **Arthritis** (**65,271** bed-days) and **Hypertension** (**64,385** bed-days) take up roughly **34%** of all hospital bed capacity (**129,656** out of **380,860** bed-days). Improve outpatient check ups and medication follow-ups for these two conditions to prevent repeat hospital stays.
+* **Match Ward Workflows to Patient Age Groups:** Set up stronger discharge planning and long-stay support for **Seniors (65+)** (**113,162** bed-days; **15.55**-day average stay), while creating faster admission and discharge processes for **Young Adults (18–35)** (**98,184** bed-days; **15.41**-day average stay).
+* **Protect Scheduled Surgeries from Unplanned Arrivals:** Because **65.91%** (**16,200**) of admissions arrive without an appointment and **Urgent** cases (**33.49%**) slightly outnumber **Emergency** cases (**32.42%**), set aside dedicated beds for scheduled procedures and direct urgent cases to outpatient clinics so planned care is not canceled.
+* **Plan Staffing and Maintenance Around Monthly Demand:** Ensure full staffing ahead of **March (2,138)** and during busy months like **August (2,212)** and **January**. Schedule equipment repairs and staff leave during slower months like **February** and **April (1,942)**.
+* **Control Pharmacy Costs Through Bulk Purchasing:** Since average patient bills vary by only **3.1%** across medications (**25,145.33** to **25,948.62**) and **Penicillin** leads total billing (**127.80M**) due to high usage, review prescribing habits and negotiate bulk discounts for top-used drugs.
+* **Maintain Strong Relationships Across All Insurance Providers:** Keep balanced contracts with all five insurers, since each brings in roughly **20%** of total revenue and bills nearly the same amount per patient (**25,568.47** to **25,737.00**, less than **0.7%** difference) across both commercial insurers and **Medicare**, while continuing to support strong patient volume from top partners like **Cigna**.
+
+
+
+
+
+
+
+
+
+
+
 * **Prioritize Discharge Speed & Bed Turnover Over Prolonged Stays:** Because longer average stays (like William Johnson's **21.71** days or Melissa Smith's **19.86** days) do not automatically generate higher total billing than  physicians (like John Smith at **313,339.36** across **11** admissions), focus on timely clinical discharges and rapid bed turnaround to maximize throughput and revenue.
   
 * **Balance Volume and Case Value Across Facilities:** Encourage facilities with high patient volume (such as Johnson PLC and Ltd Smith) to maintain strong throughput while reviewing case mix and billing efficiency on lower-volume, high-per-stay profiles so revenue stays resilient.
