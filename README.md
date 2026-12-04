@@ -22,12 +22,12 @@
 
 
 ## Domain and Context
-This project sits within the **Healthcare Operations and Revenue Cycle Analytics** domain, utilizing the synthetic *Healthcare Dataset* (`healthcare_dataset.csv`). The dataset captures patient-level hospital admission records across multiple facilities, encompassing patient demographics (`Name`, `Age`, `Gender`, `Blood Type`), clinical profiles (`Medical Condition`, `Medication`, `Test Results`), admission logistics (`Date of Admission`, `Discharge Date`, `Admission Type`, `Room Number`, `Doctor`, `Hospital`), and financial/payer details (`Insurance Provider`, `Billing Amount`).
+This project utilizes the synthetic *Healthcare Dataset* (`healthcare_dataset.csv`). The dataset captures patients hospital admission records across multiple variables encompassing patient demographics (`Name`, `Age`, `Gender`, `Blood Type`), clinical profiles (`Medical Condition`, `Medication`, `Test Results`), admission logistics (`Date of Admission`, `Discharge Date`, `Admission Type`, `Room Number`, `Doctor`, `Hospital`), and financial details (`Insurance Provider`, `Billing Amount`).
 
-In real-world hospital networks, clinical demand and financial performance are tightly linked: unscheduled emergency admissions strain ward capacity, prolonged patient stays tie up critical beds, and variations in treatment costs directly impact insurance reimbursements. Analyzing these operational, clinical, and financial dimensions together gives healthcare administrators an evidence-based view of resource utilization and payer dynamics.
+In real-world hospital networks, clinical demand and financial performance are tightly linked: unscheduled emergency admissions strain ward capacity, prolonged patient stays tie up bed space and variations in treatment costs directly impact insurance reimbursements. Analyzing these operational, clinical, and financial dimensions together gives healthcare administrators an evidence-based view of resource utilization and payer dynamics.
 
 ## Background and Purpose of Study
-Hospital groups continuously balance two competing pressures: **maintaining sufficient bed availability and clinical staffing** for incoming patients while **securing fair, predictable reimbursement agreements with insurance providers**. Without a unified view of what drives admission volume, length of stay (`Length_of_Stay`), and billed charges, leadership risks ward bottlenecks during seasonal surges, inefficient staffing across admission types, and suboptimal contract terms with major payers.
+Hospital groups continuously balance two competing pressures: **maintaining sufficient bed availability and clinical staffing** for incoming patients while **securing fair, predictable reimbursement agreements with insurance providers**. Without a unified view of what drives admission volume, length of stay and billed charges, leadership risks ward troubles during seasonal admission surges, inefficient staffing across admission types, and suboptimal contract terms with major payers.
 
 The purpose of this study is to clean, structure, and analyze patient admission and billing records  to answer core operational and financial questions for hospital leadership
 
@@ -87,7 +87,7 @@ Standardized continuous patient attributes to support Excel Pivot Table grouping
 
 | Derived Feature | Grouping Logic & Thresholds |
 | :--- | :--- |
-| `Length_of_Stay` | Computed as `Discharge Date - Date of Admission` (`1` to `30` days; cohort mean = `15.50` days) to measure true inpatient bed-day alongside raw admission counts. |
+| `Length_of_Stay` | Computed as `Discharge Date - Date of Admission` (`1` to `30` days; cohort mean = `15.50` days) to measure inpatient bed-day alongside raw admission counts. |
 | `Age_Group` | Pediatric (`0–17`), Young Adult (`18–35`), Middle Adult (`36–50`), Older Adult (`51–65`), Senior (`65+`) |
 
 
