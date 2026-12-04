@@ -1,5 +1,8 @@
 
 
+
+
+
 # Healthcare Dataset Analysis Report
 
 > **A Structured Healthcare Dataset Analysis Using Excel, SQL and PowerBI | Prepared by Victoria Onyenso**
@@ -122,6 +125,29 @@ This project uses a multi-stage analytical workflow combining spreadsheet prepar
 
 
 
-  
+
+
+
+## Analysis and Findings
+
+### 1. Bed Capacity & Length of Stay by Medical Condition
+
+Across the analyzed patient records (**380,860** total bed-days and an overall average stay of **15.50 days**), bed occupancy is distributed steadily across all six chronic conditions rather than being concentrated in a single diagnosis.
+
+| Medical Condition | Total Length of Stay (Bed-Days) | Average Length of Stay (Days) |
+| :--- | :---: | :---: |
+| **Arthritis** | `65,271` | `15.53` |
+| **Hypertension** | `64,385` | `15.54` |
+| **Asthma** | `63,297` | `15.58` |
+| **Cancer** | `63,184` | `15.56` |
+| **Diabetes** | `62,504` | `15.35` |
+| **Obesity** | `62,219` | `15.41` |
+| **Grand Total** | **`380,860`** | **`15.50`** |
+
+#### Key Hospital Insights
+* **Total Bed Demand Is Led by Arthritis and Hypertension:** **Arthritis** consumes the largest share of inpatient capacity at **`65,271` bed-days** (`15.53` days average), followed closely by **Hypertension** at **`64,385` bed-days** (`15.54` days average). Together, these two conditions account for **`129,656` bed-days**, underscoring the need for strong baseline ward and rehabilitation capacity for musculoskeletal and cardiovascular care.
+* **Longest Average Stays Occur in Asthma and Cancer:** **Asthma** records the longest average stay at **`15.58` days** (`63,297` total bed-days), closely followed by **Cancer** at **`15.56` days** (`63,184` total bed-days). Longer per-patient stays tie up beds increasing ward congestion risk when admissions surge.
+* **Diabetes** has the shortest average stay at **`15.35` days** (`62,504` total bed-days), while **Obesity** records the lowest cumulative bed-days at **`62,219`** (`15.41` days average).
+* **Balanced Multi-Condition Demand Requires Flexible Resource Allocation:** With only **`3,052` bed-days** separating the highest condition (**Arthritis**, `65,271`) from the lowest (**Obesity**, `62,219`)—and all average stays falling within a narrow **`0.23`-day** band (`15.35` to `15.58` days)—the hospital faces consistent demand across all six conditions. 
 
 
