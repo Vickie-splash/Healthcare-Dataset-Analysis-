@@ -89,6 +89,39 @@ Standardized continuous patient attributes to support Excel Pivot Table grouping
 
 
 
+
+
+## 4. Methodology
+
+### Analytical Tools
+
+This project uses a multi-stage analytical workflow combining spreadsheet preparation and Pivot Table analysis, relational SQL querying, and interactive Power BI reporting across a **55,500-row × 15-column** healthcare dataset (`healthcare_dataset.csv`, `54,860` validated rows × `17` columns post-cleaning).
+
+| Stage | Tool | Core Activities & Deliverables |
+| :--- | :--- | :--- |
+| **1. Data Preparation & Exploratory Analysis** | **Microsoft Excel** (`Raw_Data`, `Clean_Data`, `Final_Data`, `PivotTables`) | Imported `healthcare_dataset.csv`; standardized names and hospital labels; removed `534` duplicates and `106` negative billing records; engineered `Length_of_Stay` and `Age_Group`; built Pivot Tables for bed capacity, insurer billing, facilities, medications, test results, and physician workload. |
+| **2. Operational & Revenue Querying** | **SQL** | Queried the cleaned admission records to aggregate admissions, total and average length of stay (bed-days), total and average billing amounts, and subgroup breakdowns across conditions, payers, age bands, and facilities. |
+| **3. Interactive Visualization** | **Microsoft Power BI** | Modeled the cleaned dataset to build interactive executive dashboards, KPI cards (`Total Patients`, `Total Billing`, `Average Billing per Patient`, `Average Length of Stay`), and cross-filtering visuals across time, demographics, care settings, and insurers. |
+
+### Excel Functions and Tools Used
+
+1. **`TRIM()` & `PROPER()`:** Used to clean excess spaces and standardize text casing across patient names and facility labels.
+2. **`IF()`:** Used to apply conditional logic when categorizing age brackets (`Age_Group`) and evaluating billing/date rules.
+3. **`COUNT()` & `COUNTIF()`:** Used to count admissions across medical conditions, admission types, age groups, insurance providers, test outcomes, and doctors.
+4. **`SUM()` & `SUMIF()`:** Used to calculate total billed Amount.
+5. **`AVERAGE`:** Used to compute average length of stay and average billing per admission across clinical, demographic, payer, and physicians.
+6. **Pivot Tables:** Used to summarize, filter, sort, and admission volume, bed-days, length of stay, and billing amounts for hospital capacity and insurer.
+
+### SQL Expressions / Logic and Purpose in Analysis
+
+| SQL Expression / Logic | Purpose in Analysis |
+| :--- | :--- |
+| `COUNT(*)` / `COUNT(Name)` with `GROUP BY` | Measures patient admission counts by `Medical Condition`, `Admission Type`, `Age_Group`, `Insurance Provider`, `Hospital`, `Medication`, `Test Results`, and `Doctor`. |
+| `SUM(Length_of_Stay)` & `AVG(Length_of_Stay)` | Quantifies total bed-days occupied and average stay duration per condition, age group, admission type, and physician. |
+| `SUM(Billing Amount)` & `AVG(Billing Amount)` | Evaluates total billed revenue and average cost per stay across insurers, medical conditions, age brackets, facilities, and test outcomes. |
+
+
+
   
 
 
