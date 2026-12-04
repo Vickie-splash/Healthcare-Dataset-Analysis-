@@ -144,7 +144,7 @@ Across the analyzed patient records (**380,860** total bed-days and an overall a
 | **Obesity** | `62,219` | `15.41` |
 | **Grand Total** | **`380,860`** | **`15.50`** |
 
-#### Key Hospital Insights
+#### Key Hospital Findings 
 * **Total Bed Demand Is Led by Arthritis and Hypertension:** **Arthritis** consumes the largest share of inpatient capacity at **`65,271` bed-days** (`15.53` days average), followed closely by **Hypertension** at **`64,385` bed-days** (`15.54` days average). Together, these two conditions account for **`129,656` bed-days**, underscoring the need for strong baseline ward and rehabilitation capacity for musculoskeletal and cardiovascular care.
 * **Longest Average Stays Occur in Asthma and Cancer:** **Asthma** records the longest average stay at **`15.58` days** (`63,297` total bed-days), closely followed by **Cancer** at **`15.56` days** (`63,184` total bed-days). Longer per-patient stays tie up beds increasing ward congestion risk when admissions surge.
 * **Diabetes** has the shortest average stay at **`15.35` days** (`62,504` total bed-days), while **Obesity** records the lowest cumulative bed-days at **`62,219`** (`15.41` days average).
@@ -164,10 +164,31 @@ Across the **24,579** analyzed adult admissions (**380,860** total bed-days and 
 | **51–65** | `5,473` | `84,698` | `15.48` |
 | **Grand Total** | **`24,579`** | **`380,860`** | **`15.50`** |
 
-#### Key Hospital Insights
+#### Key Hospital Findings 
 * **Seniors (`65+`) Drive the Heaviest Overall Bed Demand:** The **`65+`** group has the highest admission count (**`7,279`**), the largest  bed occupancy (**`113,162` bed-days**), and the longest average stay (**`15.55` days**). Because seniors generate both high arrival volume and longer stays, geriatric ward capacity and post-acute discharge coordination are critical priorities.
 * **Young Adults (`18–35`) Rank Second Through High Admission Volume:** The **`18–35`** cohort accounts for the second-highest admissions (**`6,371`**) and total bed stay (**`98,184` bed-days**), despite having the fastest bed turnover (**`15.41` days** average stay). Together, **`65+`** and **`18–35`** account for **`211,346` bed-days**—more than half of all inpatient bed occupancy.
 * **Middle-Aged (`36–50`) and Older Adults (`51–65`) :** Both show nearly identical admission counts (**`5,456`** vs. **`5,473`**) and cumulative bed-days (**`84,816`** vs. **`84,698`**). Notably, **`36–50`** patients match seniors in average stay length (**`15.55` days**), indicating that while they are admitted less frequently, their inpatient episodes require comparable recovery durations.
+
+
+
+
+### 3. Unscheduled vs. Planned Admission Capacity (`Admission Type`)
+
+Across the **24,579** analyzed admissions, patient intake is split nearly evenly across the three admission categories. (`65.91%`) of total hospital demand is unscheduled** (`Emergency` + `Urgent`) compared to  (`34.09%`) planned** (`Elective`).
+
+| Admission Type | Number of Admissions | Percentage of Admissions |
+| :--- | :---: | :---: |
+| **Elective** *(Planned)* | `8,379` | `34.09%` |
+| **Urgent** *(Unscheduled)* | `8,232` | `33.49%` |
+| **Emergency** *(Unscheduled)* | `7,968` | `32.42%` |
+| **Grand Total** | **`24,579`** | **`100.00%`** |
+
+#### Key Hospital Insights
+* **About(`65.91%`) of Bed Capacity  Accommodate Unscheduled Demand:** Combining **Urgent** (**`8,232`** admissions; **`33.49%`**) and **Emergency** (**`7,968`** admissions; **`32.42%`**) produces **`16,200` unscheduled admissions**.
+
+Because these patients arrive immediately or within short clinical timeframes without advance booking, the hospital must ring-fence roughly **two-thirds of its flexible bed and acute triage capacity** to prevent emergency department boarding and ward gridlock.
+
+
   
 
 
