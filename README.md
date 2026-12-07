@@ -387,7 +387,7 @@ Across all 10 hospitals (**155** total admissions), total billing amount is **`4
 
 
 
-#### 7. Key Insights 
+#### 6. Key Insights 
 
 ### 1. Physician Billing & Length of Stay
 * **Longer Hospital Stays Do Not Automatically Generate Higher Billing: ** William Johnson (**152** total days; **21.71** average day stay) and Melissa Smith (**139** total days; **19.86** average day stay)  with lesser total billing Amount 
@@ -447,7 +447,7 @@ Yet John Smith generates the highest total billing (**313,339.36**) with a much 
 
 
 
-### 8. Recommendations
+### 7. Recommendations
 
 
 
@@ -462,7 +462,7 @@ Yet John Smith generates the highest total billing (**313,339.36**) with a much 
 
 
 
-### Limitations
+### 8. Limitations
 
 * **No Cost or Profit Information:** The data only shows the billing amount of patients, not the hospital's actual expenses, insurance payouts, or unpaid bills. High billing numbers (like **313,339.36** for John Smith or **655,584.18** for Johnson PLC) show total charges, not actual profit.
 * **Small Sample Sizes for Individual Doctors and Hospitals:** Comparisons between specific doctors and hospitals are based on small patient numbers (**9** to **21** admissions each). 
