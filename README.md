@@ -46,8 +46,42 @@ The project was carried out as a multi-tool data analytics project using:
 
 
 
+### 2. Executive Summary
 
-## 2. Data Description 
+This report reviews **24,579** hospital admissions, representing **630,586,250.89** in total billing amount and **380,860** total bed-days. Overall, hospital revenue and bed use are driven mainly by **how many patients are treated and how quickly beds turn over**, rather than longer hospital stays or higher prices per visit.
+
+#### Key Findings
+* **Treating More Patients Generates More Revenue Than Longer Stays:** Doctors who handle more admissions with shorter stays—like John Smith (**313,339.36** across **11** admissions)—bring in more total billing than doctors whose patients stay longer.
+* **Patient Volume vs. average billing Amount Across Hospitals:** High admission volume hospitals like Johnson PLC (**655,584.18** across **21** admissions) and Ltd Smith (**465,114.51** across **20** admissions) lead overall billing amount through steady patient flow, while average billing Amount help boost revenue at smaller admission volume hospitals like LLC Johnson (**35,287.57** average bill).
+* **Two Conditions and Two Age Groups Use Most of the Beds:** **Arthritis** (**65,271** bed-days) and **Hypertension** (**64,385** bed-days) take up about **34%** (**129,656** bed-days) of all inpatient bed capacity. By age, **Seniors (65+)** (**113,162** bed-days; **15.55**-day average stay) and **Young Adults (18–35)** (**98,184** bed-days; **15.41**-day average stay) make up **55.54%** of all admissions and **55.49%** of total bed-days.
+* **Most Admissions Are Unplanned:** **65.91%** (**16,200**) of admissions arrive without an appointment—with **Urgent** visits (**33.49%**) slightly higher than **Emergency** visits (**32.42%**) leaving **34.09%** for elective care. 
+* **Consistent Billing Across Medications and Insurers:** Average bills stay nearly the same across all medications (**25,145.33** to **25,948.62**, within **3.1%**, with **Penicillin** leading total billing Amount at **127.80M**) and across all insurance providers (**25,568.47** to **25,737.00**, less than **0.7%** difference, with **Cigna** leading total billing Amount at **127.40M**).
+
+#### Action Plan
+* **Speed Up Discharges and Bed Turnover:** Longer hospital stays do not lead to higher total revenue. Instead, doctors who treat more patients with shorter stays, like John Smith (**313,339.36** across **11** admissions), generate the most billing. Focus on discharging patients safely and quickly to free up beds and increase patient flow.
+* **Balance High Patient Volume with Strong Revenue:** Support high-volume facilities like Johnson PLC and Ltd Smith in keeping patient numbers high, while improving billing efficiency at lower-volume facilities so overall revenue stays stable.
+* **Focus Preventative Care on Arthritis and Hypertension:** **Arthritis** (**65,271** bed-days) and **Hypertension** (**64,385** bed-days) take up roughly **34%** of all hospital bed capacity (**129,656** out of **380,860** bed-days). Improve outpatient check-ups and medication follow-ups for these two conditions to prevent repeat hospital stays.
+* **Match Ward Workflows to Patient Age Groups:** Set up stronger discharge planning and long-stay support for **Seniors (65+)** (**113,162** bed-days; **15.55**-day average stay), while creating faster admission and discharge processes for **Young Adults (18–35)** (**98,184** bed-days; **15.41**-day average stay).
+* **Protect Scheduled Surgeries from Unplanned Arrivals:** Because **65.91%** (**16,200**) of admissions arrive without an appointment—and **Urgent** cases (**33.49%**) slightly outnumber **Emergency** cases (**32.42%**) set aside dedicated beds for scheduled procedures and direct urgent cases to outpatient clinics so planned care is not canceled.
+* **Plan Staffing and Maintenance Around Monthly Demand:** Ensure full staffing ahead of **March (2,138)** and during busy months like **August (2,212)** and **January**. Schedule equipment repairs and staff leave during slower months like **February** and **April (1,942)**.
+* **Control Pharmacy Costs Through Bulk Purchasing:** Since average patient bills vary by only **3.1%** across medications (**25,145.33** to **25,948.62**) and **Penicillin** leads total billing (**127.80M**) due to high usage, review prescribing habits and negotiate bulk discounts for top-used drugs.
+* **Maintain Strong Relationships Across All Insurance Providers:** Keep balanced contracts with all five insurers, since each brings in roughly the same average billing amount (**25,568.47** to **25,737.00**, less than **0.7%** difference) across both commercial insurers and **Medicare**, while continuing to support strong patient volume from top partners like **Cigna**.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 3. Data Description 
 
 ## Dataset Overview
 
