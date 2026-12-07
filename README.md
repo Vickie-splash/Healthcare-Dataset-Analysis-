@@ -54,6 +54,28 @@ Hospital groups continuously balance two competing pressures: **maintaining suff
 
 The purpose of this study is to clean, structure, and analyze patient admission and billing records  to answer core operational and financial questions for hospital leadership
 
+
+### Key Business Questions Answered
+
+1. **Physician Performance & Length of Stay:** Do longer hospital stays generate higher revenue, or is total billing Amount driven by how many patients a doctor treats?
+2. **Hospital & Facility Revenue:** How do patient admission numbers and average billing Amount affect total revenue across different hospitals?
+3. **Chronic Conditions & Bed Use:** Which medical conditions take up the most inpatient bed space, and is that driven by longer stays or more frequent admissions?
+4. **Patient Age & Ward Demand:** Which patient age groups put the greatest demand on hospital beds, and how do their length of stay and turnover patterns differ?
+5. **Unplanned vs. Planned Admissions:** How much of the hospital's bed capacity is taken up by unscheduled Urgent and Emergency visits versus planned care?
+6. **Monthly & Seasonal Trends:** How does patient admission volume change from month to month, and when are the busiest and quietest times for staffing and maintenance?
+7. **Medication Billing Impact:** Which medications generate the highest total billing, and how much does drug choice change a patient's overall bill?
+8. **Insurance Provider Performance:** How does total revenue and average per-patient billing compare across different insurance providers, including commercial insurers and Medicare?
+
+
+
+
+
+
+
+
+
+
+
 The project was carried out as a multi-tool data analytics project using:
 
 - **Microsoft Excel** — initial data inspection and cleaning, Duplicate Checks, Sheet organization, and pivot charts
