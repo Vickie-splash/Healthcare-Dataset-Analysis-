@@ -7,6 +7,22 @@
 
 > **A Structured Healthcare Dataset Analysis Using Excel, SQL and PowerBI | Prepared by Victoria Onyenso**
 
+### Key Metrics
+
+* **Total Patients:** **21.491K** 
+* **Total Admissions:** **24.579K** 
+* **Total Billing Amount:** **630.59M**
+* **Average Billing Per Patient:** **29.34K**
+* **Average Length of Stay:** **15.50** days
+
+
+
+
+
+
+
+
+
 ## Table of Contents
 
 1. [Introduction](#1-introduction)
