@@ -11,14 +11,22 @@
 
 1. [Introduction](#1-introduction)
 2. [Executive Summary](#2-executive-summary)
-3. [Data Description](#2-data-description)
-4. [Methodology](#3-methodology)
-5. [Analysis and Findings](#4-analysis-and-findings)
-6. [Key Insights](#5-key-insights)
-7. [Recommendations](#6-recommendations)
+3. [Data Description](#3-data-description)
+4. [Methodology](#4-methodology)
+5. [Analysis and Findings](#5-analysis-and-findings)
+6. [Key Insights](#6-key-insights)
+7. [Recommendations](#7-recommendations)
 8.  [Limitations](#8-limitations)
-9. [Conclusion](#7-conclusion)
-10.  [Appendix](#9-appendix)
+9. [Conclusion](#9-conclusion)
+10.  [Appendix](#10-appendix)
+
+
+
+
+
+
+
+## 1. Introduction
 
 ## Domain and Context
 This project utilizes the synthetic *Healthcare Dataset* (`healthcare_dataset.csv`). The dataset captures patients hospital admission records across multiple variables encompassing patient demographics (`Name`, `Age`, `Gender`, `Blood Type`), clinical profiles (`Medical Condition`, `Medication`, `Test Results`), admission logistics (`Date of Admission`, `Discharge Date`, `Admission Type`, `Room Number`, `Doctor`, `Hospital`), and financial details (`Insurance Provider`, `Billing Amount`).
@@ -39,6 +47,7 @@ The project was carried out as a multi-tool data analytics project using:
 
 
 
+## 1. Data Description 
 
 ## Dataset Overview
 
@@ -127,7 +136,7 @@ This project uses a multi-stage analytical workflow combining Excel and Pivot Ta
 
 
 
-## Analysis and Findings
+## 5. Analysis and Findings
 
 ### 1. Bed Capacity & Length of Stay by Medical Condition
 
@@ -378,7 +387,7 @@ Across all 10 hospitals (**155** total admissions), total billing amount is **`4
 
 
 
-#### Key Insights 
+#### 7. Key Insights 
 
 ### 1. Physician Billing & Length of Stay
 * **Longer Hospital Stays Do Not Automatically Generate Higher Billing: ** William Johnson (**152** total days; **21.71** average day stay) and Melissa Smith (**139** total days; **19.86** average day stay)  with lesser total billing Amount 
@@ -438,7 +447,7 @@ Yet John Smith generates the highest total billing (**313,339.36**) with a much 
 
 
 
-### Recommendations
+### 8. Recommendations
 
 
 
@@ -465,7 +474,7 @@ Yet John Smith generates the highest total billing (**313,339.36**) with a much 
 
 
 
-### Conclusion
+### 9. Conclusion
 
 Across **24,579** analyzed admissions (**630,586,250.89** in total billing and **380,860** total bed-days), hospital revenue and bed occupancy are driven primarily by **patient volume rather than longer hospital stays . While revenue remains evenly balanced across medications and insurance providers, **65.91%** of bed capacity is absorbed by unscheduled Urgent and Emergency arrivals and over half of all inpatient bed-days are concentrated among **Seniors (65+)** and **Young Adults (18–35)**, alongside **Arthritis** and **Hypertension**. Improving discharge speed, protecting capacity for scheduled procedures, and strengthening preventative outpatient care for high-demand patient groups provide the clearest path to optimizing bed utilization and sustaining revenue growth.
 
@@ -473,7 +482,7 @@ Across **24,579** analyzed admissions (**630,586,250.89** in total billing and *
 
 
 
-### Appendix 
+### 10. Appendix 
 
 ### Data Dictionary
 
