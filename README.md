@@ -20,7 +20,6 @@
 9. [Conclusion](#7-conclusion)
 10.  [Appendix](#9-appendix)
 
-
 ## Domain and Context
 This project utilizes the synthetic *Healthcare Dataset* (`healthcare_dataset.csv`). The dataset captures patients hospital admission records across multiple variables encompassing patient demographics (`Name`, `Age`, `Gender`, `Blood Type`), clinical profiles (`Medical Condition`, `Medication`, `Test Results`), admission logistics (`Date of Admission`, `Discharge Date`, `Admission Type`, `Room Number`, `Doctor`, `Hospital`), and financial details (`Insurance Provider`, `Billing Amount`).
 
@@ -469,6 +468,28 @@ Yet John Smith generates the highest total billing (**313,339.36**) with a much 
 ### Conclusion
 
 Across **24,579** analyzed admissions (**630,586,250.89** in total billing and **380,860** total bed-days), hospital revenue and bed occupancy are driven primarily by **patient volume rather than longer hospital stays . While revenue remains evenly balanced across medications and insurance providers, **65.91%** of bed capacity is absorbed by unscheduled Urgent and Emergency arrivals and over half of all inpatient bed-days are concentrated among **Seniors (65+)** and **Young Adults (18–35)**, alongside **Arthritis** and **Hypertension**. Improving discharge speed, protecting capacity for scheduled procedures, and strengthening preventative outpatient care for high-demand patient groups provide the clearest path to optimizing bed utilization and sustaining revenue growth.
+
+
+
+
+
+### Appendix 
+
+### Data Dictionary
+
+* `Admission_ID`: Unique identifier assigned to each inpatient admission record.
+* `Patient_Age`: Age of the patient at the time of admission.
+* `Age_Group`: Demographic age bracket used for grouping patients and analyzing ward capacity.
+* `Admission_Type`: Classification of how the patient was admitted (such as Urgent, Emergency, or Elective).
+* `Admission_Date`: Calendar date on which the patient was admitted to the facility.
+* `Discharge_Date`: Calendar date on which the patient was discharged from the facility.
+* `Length_of_Stay`: Total number of inpatient days per visit, calculated from admission to discharge.
+* `Medical_Condition`: Primary chronic diagnosis recorded for the admission.
+* `Medication`: Primary medication prescribed during the hospital stay.
+* `Doctor`: Attending physician responsible for the patient's admission and care.
+* `Hospital`: Healthcare facility or hospital entity where the admission took place.
+* `Insurance_Provider`: Insurance payer organization billed for the patient's stay.
+* `Billing_Amount`: Total amount billed for the inpatient admission.
 
 
 
