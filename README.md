@@ -212,7 +212,7 @@ This project uses a multi-stage analytical workflow combining Excel and Pivot Ta
 ## 5. Analysis and Findings
 
 
-#DASHBOARD OVERVIEW
+DASHBOARD OVERVIEW
 <img width="922" height="498" alt="image" src="https://github.com/user-attachments/assets/9111485b-d2a4-495c-b177-30f62b92ff37" />
 
 
