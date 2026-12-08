@@ -79,7 +79,7 @@ The purpose of this study is to clean, structure, and analyze patient admission 
 The project was carried out as a multi-tool data analytics project using:
 
 - **Microsoft Excel** — initial data inspection and cleaning, Duplicate Checks, Sheet organization, and pivot charts
-- **SQL Server Management Studio (SSMS) & SQLite** — structured queries, and default-rate breakdowns
+- **SQL Server Management Studio (SSMS) & SQLite** — structured queries.
 - **Power BI** — interactive dashboarding, Visual KPI tracking, Slicers
 
 
